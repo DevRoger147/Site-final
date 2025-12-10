@@ -927,7 +927,7 @@ body {
     color: var(--primary-color);
 }
 
-.footer-contact p {
+.footer-contact p {                
     display: flex;
     align-items: center;
     gap: 0.5rem;
